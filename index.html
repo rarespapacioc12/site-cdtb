@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang = "ro">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel = "stylesheet" href = "style.css">
+        <title>Conferința Districtuală de Toamnă - București</title>
+        <link rel="icon" href="images/logo.png" type="image/icon type">
+        <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBkv9AmkzGRwZGvUT5bob4NATyLgP_UCsY"></script>
+        <style>
+            @media (max-width:1404px) {
+                footer li{
+                    font-size:18px !important
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class = "wrapper">
+            <header></header>
+            <main style="min-height: 1200px;">
+                <div style="background-color: #29478b;">
+                    <img src="images/fundal.png" style="width: 100%; background-color: #29478b;" />
+                </div>
+                <div class="header">
+                    <img src="images/logo.png" class="logo-image" />
+                    <div id="countdownBox">
+                        <b><p id="countdown"></p></b>
+                        <script>
+                            var countDownDate = new Date("Sep 2, 2024 12:00:00").getTime();
+    
+                            var x = setInterval(function() {
+                                var now = new Date().getTime();
+    
+                                var distance = countDownDate - now;
+    
+                                var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                                var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                                var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                                var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    
+                                document.getElementById("countdown").innerHTML = 
+                                    "<span style='color:#29478B;'>Au mai rămas</span> " + 
+                                    "<span style='color:#f8f3ac;'>" + days + "d " + hours + "h " + minutes + "m " + seconds + "s</span> " + 
+                                    "<span style='color:#29478B;'>până la cea mai spectaculoasă conferință din istoria Districtului!</span>";
+    
+                                if (distance < 0) {
+                                    clearInterval(x);
+                                    document.getElementById("countdown").innerHTML = "<span style='color:#29478B;'>Conferința a început!</span>";
+                                }
+                            }, 1000);
+                        </script>
+                    </div>
+                </div>
+                <div>
+                    <table>
+                        <tr>
+                            <td class="map-container">
+                                <div id="map"></div>
+                            </td>                            
+                            <td class="section-one">
+                                <div class="box">
+                                    locații
+                                </div>
+                                <div class="bigbox">
+                                    <ul>
+                                        <li class="dropdown">
+                                            <div class="locations">● hoteluri
+                                            <ul class="dropdown-list">
+                                                <a href = "https://maps.app.goo.gl/LYoT8zzpuHf27qyt9" target = "_blank"><li class = "element">Novotel</li></a>
+                                                <a href = "https://maps.app.goo.gl/RmRuuh9XpQ5BPLzn7" target="_blank"><li class = "element">Radisson Park Inn</li></a>
+                                                <a href="https://maps.app.goo.gl/828iNe6Z9rCu8uFdA" target="_blank"><li class = "element">Continental Forum</li></a>
+                                                <a href="https://maps.app.goo.gl/K7fLEeqjSS7TQoP97" target="_blank"><li class = "element">Yesteday Hotel</li></a>
+                                            </ul>
+                                            </div>
+                                        </li>
+                                        <li class="dropdown">
+                                            <div class="locations">● petreceri
+                                            <ul class="dropdown-list">
+                                                <a href="https://maps.app.goo.gl/wkihF5GHLtVAir1fA" target="_blank"><li class = "element">KAYO</li></a>
+                                                <a href="https://maps.app.goo.gl/mQjwEAq8dppf4w3D9" target="_blank"><li class = "element">Blue Manara</li></a>
+                                                <a href="https://maps.app.goo.gl/xJ3JEpe28rx17Q9A9" target="_blank"><li class = "element">ONE</li></a>
+                                            </ul>
+                                            </div>
+                                        </li>
+                                        <li class="dropdown">
+                                            <div class="locations">● idlt
+                                            <ul class="dropdown-list">
+                                                <a href="https://maps.app.goo.gl/k5s5h1RroK9Z5EFC9" target="_blank"><li class = "element">Opera Națională</li></a>
+                                                <a href="https://maps.app.goo.gl/wz17sehjYB8wH5rm7" target="_blank"><li class = "element">Palatul Parlamentului</li></a>
+                                                <a href="https://maps.app.goo.gl/EFtmUKuCPevSdhn56" target="_blank"><li class = "element">Athénée Palace Hilton</li></a>
+                                            </ul>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>                             
+                            </td>
+                            <td class="section-two">
+                                <div class="box">
+                                    news & program
+                                </div>
+                                <div class="bigbox">
+                                    <ul>
+                                        <li class = "dropdown">
+                                            <div class = "program">
+                                                ● day 1
+                                                <ul class = "dropdown-list">
+                                                    <li class = "element">Check-in la hotel 12:00 - 14:00</li>
+                                                    <li class = "element">Ședința Președinților - <a href="https://maps.app.goo.gl/EFtmUKuCPevSdhn56" target="_blank">Athénée Palace Hilton</a> 17:30 - 19:30</li>
+                                                    <li class = "element">Cina festivă - <a href="https://maps.app.goo.gl/xJ3JEpe28rx17Q9A9" target="_blank">Club One</a> 20:00 - 23:00</li>
+                                                    <li class = "element">After Party - <a href="https://maps.app.goo.gl/xJ3JEpe28rx17Q9A9" target="_blank">Club One</a> 00:00 - 03:00</li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                        <li class = "dropdown">
+                                            <div class = "program">
+                                                ● day 2
+                                                <ul class = "dropdown-list">
+                                                    <li class = "element">Intrare IDLT - <a href="https://maps.app.goo.gl/k5s5h1RroK9Z5EFC9" target="_blank">Opera Națională</a> 9:30</li>
+                                                    <li class = "element">IDLT - <a href="https://maps.app.goo.gl/k5s5h1RroK9Z5EFC9" target="_blank">Opera Națională</a> 10:00 - 13:00</li>
+                                                    <li class = "element">Pauză 13:00 - 14:00</li>
+                                                    <li class = "element">IDLT - <a href="https://maps.app.goo.gl/k5s5h1RroK9Z5EFC9" target="_blank">Opera Națională</a> 14:00 - 17:00</li>
+                                                    <li class = "element">After Party - <a href="https://maps.app.goo.gl/mQjwEAq8dppf4w3D9" target="_blank">Blue Manara</a> 22:00 - 03:00</li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                        <li class = "dropdown">
+                                            <div class = "program">
+                                                ● day 3
+                                                <ul class = "dropdown-list">
+                                                    <li class = "element">Intrare Conferință - <a href="https://maps.app.goo.gl/wz17sehjYB8wH5rm7" target="_blank">Palatul Parlamentului</a> 8:30</li>
+                                                    <li class = "element">Conferință - <a href="https://maps.app.goo.gl/wz17sehjYB8wH5rm7" target="_blank">Palatul Parlamentului</a> 9:00 - 13:00</li>
+                                                    <li class = "element">Pauză 13:00 - 14:00</li>
+                                                    <li class = "element">Conferință - <a href="https://maps.app.goo.gl/wz17sehjYB8wH5rm7" target="_blank">Palatul Parlamentului</a> 14:00 - 18:00</li>
+                                                    <li class = "element">After Party - <a href="https://maps.app.goo.gl/wkihF5GHLtVAir1fA" target="_blank">Kayo</a> 22:00 - 05:00</li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                        <li class = "dropdown">
+                                            <div class = "program">
+                                                ● day 4
+                                                <ul class = "dropdown-list">
+                                                    <li class = "element">Check-out 12:00 - 14:00</li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                        <li class = "dropdown">
+                                            <div class = "program">
+                                                ● news
+                                                <ul class = "dropdown-list">
+                                                    <li class = "element">No news for the moment...</li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </td>
+                        </tr>
+                        <script>
+document.addEventListener('DOMContentLoaded', function() {
+    var dropdowns = document.querySelectorAll('.dropdown');
+
+    dropdowns.forEach(function(dropdown) {
+        dropdown.addEventListener('click', function(event) {
+            // Previne propagarea clicului către document
+            event.stopPropagation();
+
+            var dropdownList = this.querySelector('.dropdown-list');
+
+            // Închide toate celelalte dropdown-uri
+            document.querySelectorAll('.dropdown-list').forEach(function(list) {
+                if (list !== dropdownList) {
+                    list.classList.remove('show');
+                }
+            });
+
+            // Dezactivează clasa expanded pentru toate elementele .locations, .program, și .section-two
+            document.querySelectorAll('.locations').forEach(function(loc) {
+                loc.classList.remove('expanded');
+            });
+            document.querySelectorAll('.program').forEach(function(prog) {
+                prog.classList.remove('expanded');
+            });
+            // Dezactivează clasa expanded și pentru main
+            var mainElement = document.querySelector('main');
+            mainElement.classList.remove('expanded');
+
+            // Toggle pentru dropdown-ul curent
+            dropdownList.classList.toggle('show');
+
+            // Schimbă înălțimea claselor locations, program, section-two și main
+            var locations = this.querySelector('.locations');
+            var program = this.querySelector('.program')
+
+            if (dropdownList.classList.contains('show')) {
+                if (locations) {
+                    locations.classList.add('expanded');
+                }
+                if (program) {
+                    program.classList.add('expanded');
+                }
+                // Extinde și main-ul dacă dropdown-ul este deschis
+                mainElement.classList.add('expanded');
+            }
+        });
+    });
+
+    // Închide toate dropdown-urile și dezactivează clasa expanded dacă se face clic în afara lor
+    document.addEventListener('click', function(event) {
+        document.querySelectorAll('.dropdown-list').forEach(function(list) {
+            list.classList.remove('show');
+        });
+        document.querySelectorAll('.locations').forEach(function(loc) {
+            loc.classList.remove('expanded');
+        });
+        document.querySelectorAll('.program').forEach(function(prog) {
+            prog.classList.remove('expanded');
+        });
+        // Dezactivează clasa expanded și pentru main
+        var mainElement = document.querySelector('main');
+        mainElement.classList.remove('expanded');
+    });
+});
+
+                        </script>
+                    </table>
+                    <script>
+                    function initMap() {
+                    // Crearea hărții
+                    var map = new google.maps.Map(document.getElementById('map'), {
+                        center: {lat: 44.436059, lng: 26.102520},
+                        zoom: 11
+                    });
+
+                    // Definirea locațiilor și markerilor
+                    var locations = [
+                        {lat: 44.4368872, lng: 26.0947028, name: "Novotel"},
+                        {lat: 44.4411007, lng: 26.0910407, name: "Radisson Park Inn"},
+                        {lat: 44.4298275, lng: 26.0793522, name: "Continental Forum"},
+                        {lat: 44.4416919, lng: 26.0565267, name: "Yesteday Hotel"},
+                        {lat: 44.4409584, lng: 26.0931144, name: "Athénée Palace Hilton"},
+                        {lat: 44.4354887, lng: 26.0768888, name: "Opera Națională"},
+                        {lat: 44.4275073, lng: 26.0847703, name: "Palatul Parlamentului"},
+                        {lat: 44.4767774, lng: 26.0852505, name: "KAYO"},
+                        {lat: 44.4441045, lng: 26.0446836, name: "Blue Manara"},
+                        {lat: 44.445835, lng: 26.0569633, name: "ONE"}
+                    ];
+
+                    // Adăugarea markerilor pe hartă
+                    locations.forEach(function(location) {
+                        var marker = new google.maps.Marker({
+                            position: {lat: location.lat, lng: location.lng},
+                            map: map,
+                            title: location.name
+                        });
+
+                        marker.addListener('click', function() {
+                            // Deschiderea Google Maps pentru căutarea după numele locației
+                            var url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location.name)}`;
+                            window.open(url, '_blank');
+                        });
+                    });
+                }
+        
+                    // Inițializarea hărții după ce pagina este încărcată
+                    window.onload = initMap;
+                    </script>
+                </div>
+            </main>
+            <footer>
+                <table>
+                    <tr>
+                        <td>
+                            <ul>
+                                <li><b>Info Centre CDTB</b></li>
+                                <li><a href="tel:+40 (750) 425 419" target="_blank">+40 (750) 425 419</a></li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li><b>Giulia Mîndroc</b></li>
+                                <li><ul>
+                                        <li>Interact București Mihai Viteazul</li>
+                                        <li>Past-President</li>
+                                        <li>Project Manager Adjunct</li>
+                                    </ul>
+                                </li>
+                                <li><a href="tel:+40 (770) 298 556" target="_blank">+40 (770) 298 556</a></li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li><b>Teodora Alecse</b></li>
+                                <li><ul>
+                                        <li>Asistent Zonal al Zonei 2</li>
+                                        <li>Interact București Triumph</li>
+                                        <li>Project Manager General</li>
+                                    </ul>
+                                </li>
+                                <li><a href="tel:+40 (749) 045 593" target="_blank">+40 (749) 045 593</a></li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li><b>Mustafa Teke</b></li>
+                                <li><ul>
+                                        <li>Interact București Triumph</li>
+                                        <li>Președinte</li>
+                                        <li>Director de finanțe și logistică</li>
+                                    </ul>
+                                </li>
+                                <li><a href="tel:+40 (733) 064 958" target="_blank">+40 (733) 064 958</a></li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li><b>Socials</b></li>
+                                <li><a href="https://www.instagram.com/districtualalabucuresti/" target="_blank"><img src="images/ig.png" style="width: 16px;"> districtualalabucuresti</a></li>
+                                <li><a href="https://www.tiktok.com/@cdt.bucuresti" target="_blank"><img src="images/tt.png" style="width: 16px;"> cdt.bucuresti</a></li>
+                            </ul>
+                        </td>
+                    </tr>
+                </table>
+            </footer>
+        </div>
+    </body>
+</html>
